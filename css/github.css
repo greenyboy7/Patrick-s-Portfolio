@@ -1,0 +1,41 @@
+body{
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #000;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+#github{
+    padding: 40px;
+    text-align: center;
+    align-items: center;
+    background: #f9f9f9;
+    border-radius: 8px;
+}
+#github h2{
+    margin-bottom: 10px;
+}
+
+#github a{
+    display: inline-block;
+    margin-top: 15px;
+    color: white;
+    background: #24292e;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+#github a:hover{
+    background: #000;
+}
+.btn{
+    display: inline-block;
+    margin-top: 50px;
+    text-decoration: none;
+    padding: 6px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    background: #0b3514;
+    text-align: center;
+
+
+}

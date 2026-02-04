@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #020617;
+    color: #e5e7eb;
+    line-height: 1.7;
+}
+
+/* MAIN CONTAINER */
+.about-container {
+    max-width: 1000px;
+    margin: 120px auto 60px;
+    padding: 0 20px;
+}
+
+/* HEADINGS */
+.about-container h1 {
+    font-size: 2.5rem;
+    color: #38bdf8;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.about-container h2 {
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    color: #f8fafc;
+}
+
+/* TEXT */
+.about-container p {
+    margin-bottom: 18px;
+    font-size: 1rem;
+    color: #cbd5f5;
+}
+
+.about-container .intro {
+    font-size: 1.1rem;
+}
+
+/* CARDS */
+.about-sections {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.about-card {
+    background: #0f172a;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    transition: transform 0.3s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+}
+
+/* LISTS */
+.about-card ul {
+    list-style: none;
+}
+
+.about-card ul li {
+    padding-left: 20px;
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.about-card ul li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #38bdf8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .about-container h1 {
+        font-size: 2rem;
+    }
+}
