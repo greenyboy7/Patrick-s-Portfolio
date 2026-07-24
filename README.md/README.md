@@ -120,7 +120,11 @@ Kirinyaga University
 ## 📞 Contact
 
 Email:
-patrickmueti@example.com
+muetipatrick14@example.com
+Phone:
++254798912653
+WhatsApp:
++254798912653
 
 Location:
 Mombasa, Kenya
