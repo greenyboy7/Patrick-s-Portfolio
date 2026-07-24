@@ -1,89 +1,332 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Segoe UI', sans-serif;
+/*==========================================================
+                    PAGE HEADER
+==========================================================*/
+
+.page-header{
+
+    padding:140px 0 80px;
+    background:linear-gradient(135deg,#2563EB,#1D4ED8);
+    color:#fff;
+    text-align:center;
+
 }
 
-body {
-    background: #020617;
-    color: #e5e7eb;
-    line-height: 1.7;
+.page-header h1{
+
+    font-size:3rem;
+    margin-bottom:15px;
+
 }
 
-/* MAIN CONTAINER */
-.about-container {
-    max-width: 1000px;
-    margin: 120px auto 60px;
-    padding: 0 20px;
+.page-header p{
+
+    max-width:650px;
+    margin:auto;
+    font-size:1.05rem;
+    opacity:.95;
+
 }
 
-/* HEADINGS */
-.about-container h1 {
-    font-size: 2.5rem;
-    color: #38bdf8;
-    margin-bottom: 25px;
-    text-align: center;
+/*==========================================================
+                    ABOUT SECTION
+==========================================================*/
+
+.about-section{
+
+    background:#F8FAFC;
+
 }
 
-.about-container h2 {
-    font-size: 1.4rem;
-    margin-bottom: 15px;
-    color: #f8fafc;
+.about-grid{
+
+    display:grid;
+    grid-template-columns:350px 1fr;
+    gap:60px;
+    align-items:center;
+
 }
 
-/* TEXT */
-.about-container p {
-    margin-bottom: 18px;
-    font-size: 1rem;
-    color: #cbd5f5;
+.about-image{
+
+    display:flex;
+    justify-content:center;
+
 }
 
-.about-container .intro {
-    font-size: 1.1rem;
+.about-image img{
+
+    width:320px;
+    height:320px;
+    object-fit:cover;
+    border-radius:50%;
+    border:8px solid white;
+    box-shadow:0 20px 45px rgba(37,99,235,.15);
+
 }
 
-/* CARDS */
-.about-sections {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 25px;
-    margin-top: 40px;
+.about-content h2{
+
+    font-size:2.5rem;
+    color:#0F172A;
+    margin-bottom:10px;
+
 }
 
-.about-card {
-    background: #0f172a;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
-    transition: transform 0.3s ease;
+.about-content h3{
+
+    color:#2563EB;
+    margin-bottom:25px;
+    font-size:1.4rem;
+
 }
 
-.about-card:hover {
-    transform: translateY(-5px);
+.about-content p{
+
+    color:#64748B;
+    margin-bottom:18px;
+    text-align:justify;
+
 }
 
-/* LISTS */
-.about-card ul {
-    list-style: none;
+.about-buttons{
+
+    margin-top:30px;
+    display:flex;
+    gap:20px;
+
 }
 
-.about-card ul li {
-    padding-left: 20px;
-    position: relative;
-    margin-bottom: 10px;
+/*==========================================================
+                PERSONAL INFORMATION
+==========================================================*/
+
+.info-grid{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+
 }
 
-.about-card ul li::before {
-    content: "✔";
-    position: absolute;
-    left: 0;
-    color: #38bdf8;
+.info-card{
+
+    padding:25px;
+    text-align:center;
+
 }
 
-/* RESPONSIVE */
-@media (max-width: 600px) {
-    .about-container h1 {
-        font-size: 2rem;
+.info-card strong{
+
+    color:#2563EB;
+    display:block;
+    margin-bottom:12px;
+    font-size:1rem;
+
+}
+
+.info-card p{
+
+    color:#475569;
+
+}
+
+/*==========================================================
+                TECHNICAL SKILLS
+==========================================================*/
+
+.skills-grid{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+
+}
+
+.skill-card{
+
+    padding:35px 25px;
+    text-align:center;
+
+}
+
+.skill-card i{
+
+    font-size:3rem;
+    color:#2563EB;
+    margin-bottom:20px;
+
+}
+
+.skill-card h3{
+
+    margin-bottom:20px;
+    color:#0F172A;
+
+}
+
+.skill-card ul{
+
+    list-style:none;
+
+}
+
+.skill-card li{
+
+    margin:12px 0;
+    color:#64748B;
+
+}
+
+/*==========================================================
+                PROFESSIONAL STRENGTHS
+==========================================================*/
+
+.strengths{
+
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:18px;
+
+}
+
+.strengths span{
+
+    background:#fff;
+    color:#2563EB;
+    padding:14px 24px;
+    border-radius:50px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    font-weight:600;
+    transition:.3s;
+
+}
+
+.strengths span:hover{
+
+    background:#2563EB;
+    color:white;
+    transform:translateY(-5px);
+
+}
+
+/*==========================================================
+                    ANIMATIONS
+==========================================================*/
+
+.about-image{
+
+    animation:fadeLeft .8s ease;
+
+}
+
+.about-content{
+
+    animation:fadeRight .8s ease;
+
+}
+
+@keyframes fadeLeft{
+
+    from{
+
+        opacity:0;
+        transform:translateX(-60px);
+
     }
+
+    to{
+
+        opacity:1;
+        transform:translateX(0);
+
+    }
+
+}
+
+@keyframes fadeRight{
+
+    from{
+
+        opacity:0;
+        transform:translateX(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateX(0);
+
+    }
+
+}
+
+/*==========================================================
+                    RESPONSIVE
+==========================================================*/
+
+@media(max-width:992px){
+
+.about-grid{
+
+    grid-template-columns:1fr;
+    text-align:center;
+
+}
+
+.about-content p{
+
+    text-align:left;
+
+}
+
+.about-buttons{
+
+    justify-content:center;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.page-header h1{
+
+    font-size:2.3rem;
+
+}
+
+.about-image img{
+
+    width:260px;
+    height:260px;
+
+}
+
+.about-content h2{
+
+    font-size:2rem;
+
+}
+
+.about-content h3{
+
+    font-size:1.2rem;
+
+}
+
+.about-buttons{
+
+    flex-direction:column;
+
+}
+
+.about-buttons .btn{
+
+    width:100%;
+    text-align:center;
+
+}
+
 }
